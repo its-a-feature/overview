@@ -62157,12 +62157,12 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 135,
+        "count": 376
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 93,
+        "unique": 71
       }
     },
     "2026-11-29": {
@@ -62194,6 +62194,58 @@
         "specterops.io": {
           "count": 22,
           "unique": 18
+        },
+        "DuckDuckGo": {
+          "count": 17,
+          "unique": 13
+        },
+        "specterops.github.io": {
+          "count": 8,
+          "unique": 7
+        },
+        "teams.public.onecdn.static.microsoft": {
+          "count": 8,
+          "unique": 4
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-11-30": {
+      "referrer": {
+        "Google": {
+          "count": 473,
+          "unique": 363
+        },
+        "github.com": {
+          "count": 318,
+          "unique": 236
+        },
+        "academy.hackthebox.com": {
+          "count": 43,
+          "unique": 36
+        },
+        "Bing": {
+          "count": 30,
+          "unique": 24
+        },
+        "search.brave.com": {
+          "count": 29,
+          "unique": 18
+        },
+        "chatgpt.com": {
+          "count": 22,
+          "unique": 3
+        },
+        "specterops.io": {
+          "count": 18,
+          "unique": 15
         },
         "DuckDuckGo": {
           "count": 17,
@@ -92520,6 +92572,26 @@
         }
       },
       "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 4,
+        "unique": 4
+      }
+    },
+    "2026-11-29": {
+      "referrer": {
+        "Google": {
+          "count": 1,
+          "unique": 1
+        },
+        "github.com": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
         "unique": 0,
         "count": 0
       },
@@ -92528,7 +92600,7 @@
         "unique": 0
       }
     },
-    "2026-11-29": {
+    "2026-11-30": {
       "referrer": {
         "Google": {
           "count": 1,
@@ -117153,8 +117225,8 @@
         "count": 0
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 5,
+        "unique": 4
       }
     },
     "2026-11-29": {
@@ -117166,6 +117238,30 @@
         "github.com": {
           "count": 3,
           "unique": 3
+        },
+        "teams.public.onecdn.static.microsoft": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-11-30": {
+      "referrer": {
+        "Google": {
+          "count": 4,
+          "unique": 4
+        },
+        "github.com": {
+          "count": 2,
+          "unique": 2
         },
         "teams.public.onecdn.static.microsoft": {
           "count": 1,
@@ -147090,6 +147186,22 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-11-30": {
+      "referrer": {
+        "github.com": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/its-a-feature/HealthInspector": {
@@ -176644,11 +176756,35 @@
         "count": 0
       },
       "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-11-29": {
+      "referrer": {
+        "github.com": {
+          "count": 3,
+          "unique": 3
+        },
+        "Google": {
+          "count": 1,
+          "unique": 1
+        },
+        "m.search.naver.com": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
         "count": 0,
         "unique": 0
       }
     },
-    "2026-11-29": {
+    "2026-11-30": {
       "referrer": {
         "github.com": {
           "count": 3,
@@ -213923,6 +214059,34 @@
         }
       },
       "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 3,
+        "unique": 3
+      }
+    },
+    "2026-11-29": {
+      "referrer": {
+        "Google": {
+          "count": 4,
+          "unique": 4
+        },
+        "Baidu": {
+          "count": 1,
+          "unique": 1
+        },
+        "ecosia.org": {
+          "count": 1,
+          "unique": 1
+        },
+        "elastic.co": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
         "unique": 0,
         "count": 0
       },
@@ -213931,7 +214095,7 @@
         "unique": 0
       }
     },
-    "2026-11-29": {
+    "2026-11-30": {
       "referrer": {
         "Google": {
           "count": 4,
@@ -229331,6 +229495,17 @@
       }
     },
     "2026-11-29": {
+      "referrer": {},
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-11-30": {
       "referrer": {},
       "clones": {
         "unique": 0,
@@ -245560,6 +245735,17 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-11-30": {
+      "referrer": {},
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/its-a-feature/macOSCameraCapture": {
@@ -261632,6 +261818,17 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-11-30": {
+      "referrer": {},
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/MythicContainer": {
@@ -274104,6 +274301,16 @@
         "count": 2,
         "unique": 2
       }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 5,
+        "count": 5
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/MythicContainerPyPi": {
@@ -285536,6 +285743,16 @@
         "count": 1,
         "unique": 1
       }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/mythic_sync": {
@@ -290320,6 +290537,16 @@
       }
     },
     "2026-11-27": {
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-11-28": {
       "clones": {
         "unique": 0,
         "count": 0
@@ -302810,6 +303037,16 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/Documentation": {
@@ -312680,6 +312917,16 @@
       },
       "traffic": {
         "count": 5,
+        "unique": 5
+      }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 7,
         "unique": 5
       }
     }
@@ -325804,6 +326051,16 @@
         "count": 4,
         "unique": 3
       }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 2,
+        "count": 3
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/ExampleContainers": {
@@ -337866,6 +338123,16 @@
         "count": 2,
         "unique": 1
       }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 3,
+        "count": 3
+      },
+      "traffic": {
+        "count": 17,
+        "unique": 3
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/Mythic_Docker_Templates": {
@@ -348827,6 +349094,16 @@
       "traffic": {
         "count": 0,
         "unique": 0
+      }
+    },
+    "2026-11-28": {
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
       }
     }
   }

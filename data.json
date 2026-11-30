@@ -68,16 +68,16 @@
       "releases_url": "https://api.github.com/repos/its-a-feature/Mythic/releases{/id}",
       "deployments_url": "https://api.github.com/repos/its-a-feature/Mythic/deployments",
       "created_at": "2018-07-05T02:09:59Z",
-      "updated_at": "2026-11-28T18:13:10Z",
-      "pushed_at": "2026-11-28T23:37:31Z",
+      "updated_at": "2026-11-29T13:42:26Z",
+      "pushed_at": "2026-11-29T18:30:24Z",
       "git_url": "git://github.com/its-a-feature/Mythic.git",
       "ssh_url": "git@github.com:its-a-feature/Mythic.git",
       "clone_url": "https://github.com/its-a-feature/Mythic.git",
       "svn_url": "https://github.com/its-a-feature/Mythic",
       "homepage": "",
-      "size": 919568,
-      "stargazers_count": 4949,
-      "watchers_count": 4949,
+      "size": 919583,
+      "stargazers_count": 4954,
+      "watchers_count": 4954,
       "language": "JavaScript",
       "has_issues": true,
       "has_projects": true,
@@ -85,7 +85,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 632,
+      "forks_count": 633,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -104,9 +104,9 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 632,
+      "forks": 633,
       "open_issues": 48,
-      "watchers": 4949,
+      "watchers": 4954,
       "default_branch": "master",
       "permissions": {
         "admin": true,
@@ -143,17 +143,17 @@
           "status": "disabled"
         }
       },
-      "network_count": 632,
+      "network_count": 633,
       "subscribers_count": 84,
       "latest": {
         "branch": "Mythic-v4.0.0",
-        "commit_message": "updating operator edit feature",
-        "commit_date": 1795909048.0
+        "commit_message": "updating bulk actions table to virtualized tables",
+        "commit_date": 1795977021.0
       },
       "category": "Mythic",
       "clones": {
-        "count": 9052,
-        "uniques": 1666
+        "count": 8352,
+        "uniques": 1670
       }
     },
     {
@@ -309,8 +309,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 21,
-        "uniques": 20
+        "count": 22,
+        "uniques": 21
       }
     },
     {
@@ -780,8 +780,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 23,
-        "uniques": 20
+        "count": 21,
+        "uniques": 18
       }
     },
     {
@@ -937,7 +937,7 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 27,
+        "count": 26,
         "uniques": 22
       }
     },
@@ -1961,8 +1961,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 6,
-        "uniques": 6
+        "count": 5,
+        "uniques": 5
       }
     },
     {
@@ -2297,7 +2297,7 @@
       "category": "MythicMeta",
       "clones": {
         "count": 202,
-        "uniques": 132
+        "uniques": 131
       }
     },
     {
@@ -2474,7 +2474,7 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 114,
+        "count": 112,
         "uniques": 56
       }
     },
@@ -3048,8 +3048,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 115,
-        "uniques": 41
+        "count": 114,
+        "uniques": 42
       }
     },
     {
@@ -3210,8 +3210,8 @@
       },
       "category": "MythicDocs",
       "clones": {
-        "count": 15,
-        "uniques": 15
+        "count": 14,
+        "uniques": 14
       }
     },
     {
@@ -3283,13 +3283,13 @@
       "deployments_url": "https://api.github.com/repos/MythicMeta/overview/deployments",
       "created_at": "2023-04-20T23:05:14Z",
       "updated_at": "2026-11-12T07:34:50Z",
-      "pushed_at": "2026-11-28T07:05:22Z",
+      "pushed_at": "2026-11-29T06:34:45Z",
       "git_url": "git://github.com/MythicMeta/overview.git",
       "ssh_url": "git@github.com:MythicMeta/overview.git",
       "clone_url": "https://github.com/MythicMeta/overview.git",
       "svn_url": "https://github.com/MythicMeta/overview",
       "homepage": null,
-      "size": 28131,
+      "size": 28147,
       "stargazers_count": 8,
       "watchers_count": 8,
       "language": "JavaScript",
@@ -3384,13 +3384,13 @@
       "latest": {
         "branch": "main",
         "commit_message": "update data via action",
-        "commit_date": 1795849520.0,
+        "commit_date": 1795934083.0,
         "icon": ""
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 180,
-        "uniques": 94
+        "count": 178,
+        "uniques": 92
       }
     },
     {
@@ -3568,8 +3568,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 56,
-        "uniques": 40
+        "count": 59,
+        "uniques": 42
       }
     },
     {
@@ -3747,8 +3747,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 17,
-        "uniques": 15
+        "count": 16,
+        "uniques": 14
       }
     }
   ]
