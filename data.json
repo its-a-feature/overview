@@ -68,7 +68,7 @@
       "releases_url": "https://api.github.com/repos/its-a-feature/Mythic/releases{/id}",
       "deployments_url": "https://api.github.com/repos/its-a-feature/Mythic/deployments",
       "created_at": "2018-07-05T02:09:59Z",
-      "updated_at": "2026-11-29T13:42:26Z",
+      "updated_at": "2026-11-30T17:18:51Z",
       "pushed_at": "2026-11-29T18:30:24Z",
       "git_url": "git://github.com/its-a-feature/Mythic.git",
       "ssh_url": "git@github.com:its-a-feature/Mythic.git",
@@ -76,8 +76,8 @@
       "svn_url": "https://github.com/its-a-feature/Mythic",
       "homepage": "",
       "size": 919583,
-      "stargazers_count": 4954,
-      "watchers_count": 4954,
+      "stargazers_count": 4956,
+      "watchers_count": 4956,
       "language": "JavaScript",
       "has_issues": true,
       "has_projects": true,
@@ -85,7 +85,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 633,
+      "forks_count": 634,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -104,9 +104,9 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 633,
+      "forks": 634,
       "open_issues": 48,
-      "watchers": 4954,
+      "watchers": 4956,
       "default_branch": "master",
       "permissions": {
         "admin": true,
@@ -143,7 +143,7 @@
           "status": "disabled"
         }
       },
-      "network_count": 633,
+      "network_count": 634,
       "subscribers_count": 84,
       "latest": {
         "branch": "Mythic-v4.0.0",
@@ -152,8 +152,8 @@
       },
       "category": "Mythic",
       "clones": {
-        "count": 8352,
-        "uniques": 1670
+        "count": 8623,
+        "uniques": 1704
       }
     },
     {
@@ -309,8 +309,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 22,
-        "uniques": 21
+        "count": 23,
+        "uniques": 22
       }
     },
     {
@@ -466,8 +466,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 13,
-        "uniques": 13
+        "count": 14,
+        "uniques": 14
       }
     },
     {
@@ -623,8 +623,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 23,
-        "uniques": 17
+        "count": 22,
+        "uniques": 16
       }
     },
     {
@@ -781,7 +781,7 @@
       "category": "macOS Tool",
       "clones": {
         "count": 21,
-        "uniques": 18
+        "uniques": 17
       }
     },
     {
@@ -1129,7 +1129,7 @@
         "releases_url": "https://api.github.com/repos/axelexic/CSOps/releases{/id}",
         "deployments_url": "https://api.github.com/repos/axelexic/CSOps/deployments",
         "created_at": "2012-01-11T00:42:49Z",
-        "updated_at": "2026-03-11T05:55:39Z",
+        "updated_at": "2026-11-30T12:21:49Z",
         "pushed_at": "2024-03-21T13:34:35Z",
         "git_url": "git://github.com/axelexic/CSOps.git",
         "ssh_url": "git@github.com:axelexic/CSOps.git",
@@ -1137,8 +1137,8 @@
         "svn_url": "https://github.com/axelexic/CSOps",
         "homepage": "",
         "size": 92,
-        "stargazers_count": 84,
-        "watchers_count": 84,
+        "stargazers_count": 85,
+        "watchers_count": 85,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
@@ -1161,7 +1161,7 @@
         "visibility": "public",
         "forks": 15,
         "open_issues": 0,
-        "watchers": 84,
+        "watchers": 85,
         "default_branch": "master"
       },
       "source": {
@@ -1232,7 +1232,7 @@
         "releases_url": "https://api.github.com/repos/axelexic/CSOps/releases{/id}",
         "deployments_url": "https://api.github.com/repos/axelexic/CSOps/deployments",
         "created_at": "2012-01-11T00:42:49Z",
-        "updated_at": "2026-03-11T05:55:39Z",
+        "updated_at": "2026-11-30T12:21:49Z",
         "pushed_at": "2024-03-21T13:34:35Z",
         "git_url": "git://github.com/axelexic/CSOps.git",
         "ssh_url": "git@github.com:axelexic/CSOps.git",
@@ -1240,8 +1240,8 @@
         "svn_url": "https://github.com/axelexic/CSOps",
         "homepage": "",
         "size": 92,
-        "stargazers_count": 84,
-        "watchers_count": 84,
+        "stargazers_count": 85,
+        "watchers_count": 85,
         "language": "C",
         "has_issues": true,
         "has_projects": true,
@@ -1264,7 +1264,7 @@
         "visibility": "public",
         "forks": 15,
         "open_issues": 0,
-        "watchers": 84,
+        "watchers": 85,
         "default_branch": "master"
       },
       "security_and_analysis": {
@@ -1495,7 +1495,7 @@
       "releases_url": "https://api.github.com/repos/D00MFist/PersistentJXA/releases{/id}",
       "deployments_url": "https://api.github.com/repos/D00MFist/PersistentJXA/deployments",
       "created_at": "2020-08-02T01:49:49Z",
-      "updated_at": "2026-11-27T19:50:18Z",
+      "updated_at": "2026-11-30T16:07:59Z",
       "pushed_at": "2026-03-26T13:23:42Z",
       "git_url": "git://github.com/D00MFist/PersistentJXA.git",
       "ssh_url": "git@github.com:D00MFist/PersistentJXA.git",
@@ -1503,8 +1503,8 @@
       "svn_url": "https://github.com/D00MFist/PersistentJXA",
       "homepage": null,
       "size": 108,
-      "stargazers_count": 291,
-      "watchers_count": 291,
+      "stargazers_count": 292,
+      "watchers_count": 292,
       "language": "JavaScript",
       "has_issues": true,
       "has_projects": true,
@@ -1533,7 +1533,7 @@
       "visibility": "public",
       "forks": 30,
       "open_issues": 0,
-      "watchers": 291,
+      "watchers": 292,
       "default_branch": "master",
       "permissions": {
         "admin": false,
@@ -1961,8 +1961,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       }
     },
     {
@@ -2118,8 +2118,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 8,
-        "uniques": 8
+        "count": 7,
+        "uniques": 7
       }
     },
     {
@@ -2296,7 +2296,7 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 202,
+        "count": 203,
         "uniques": 131
       }
     },
@@ -2474,8 +2474,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 112,
-        "uniques": 56
+        "count": 111,
+        "uniques": 55
       }
     },
     {
@@ -3048,8 +3048,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 114,
-        "uniques": 42
+        "count": 111,
+        "uniques": 41
       }
     },
     {
@@ -3210,8 +3210,8 @@
       },
       "category": "MythicDocs",
       "clones": {
-        "count": 14,
-        "uniques": 14
+        "count": 12,
+        "uniques": 12
       }
     },
     {
@@ -3283,13 +3283,13 @@
       "deployments_url": "https://api.github.com/repos/MythicMeta/overview/deployments",
       "created_at": "2023-04-20T23:05:14Z",
       "updated_at": "2026-11-12T07:34:50Z",
-      "pushed_at": "2026-11-29T06:34:45Z",
+      "pushed_at": "2026-11-30T07:14:35Z",
       "git_url": "git://github.com/MythicMeta/overview.git",
       "ssh_url": "git@github.com:MythicMeta/overview.git",
       "clone_url": "https://github.com/MythicMeta/overview.git",
       "svn_url": "https://github.com/MythicMeta/overview",
       "homepage": null,
-      "size": 28147,
+      "size": 30231,
       "stargazers_count": 8,
       "watchers_count": 8,
       "language": "JavaScript",
@@ -3384,13 +3384,13 @@
       "latest": {
         "branch": "main",
         "commit_message": "update data via action",
-        "commit_date": 1795934083.0,
+        "commit_date": 1796022872.0,
         "icon": ""
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 178,
-        "uniques": 92
+        "count": 161,
+        "uniques": 85
       }
     },
     {
@@ -3568,8 +3568,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 59,
-        "uniques": 42
+        "count": 55,
+        "uniques": 38
       }
     },
     {
@@ -3747,8 +3747,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 16,
-        "uniques": 14
+        "count": 13,
+        "uniques": 13
       }
     }
   ]
