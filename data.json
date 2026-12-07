@@ -68,16 +68,16 @@
       "releases_url": "https://api.github.com/repos/its-a-feature/Mythic/releases{/id}",
       "deployments_url": "https://api.github.com/repos/its-a-feature/Mythic/deployments",
       "created_at": "2018-07-05T02:09:59Z",
-      "updated_at": "2026-12-05T18:57:00Z",
-      "pushed_at": "2026-12-05T22:29:20Z",
+      "updated_at": "2026-12-06T20:59:25Z",
+      "pushed_at": "2026-12-06T21:20:56Z",
       "git_url": "git://github.com/its-a-feature/Mythic.git",
       "ssh_url": "git@github.com:its-a-feature/Mythic.git",
       "clone_url": "https://github.com/its-a-feature/Mythic.git",
       "svn_url": "https://github.com/its-a-feature/Mythic",
       "homepage": "",
-      "size": 919643,
-      "stargazers_count": 4967,
-      "watchers_count": 4967,
+      "size": 919715,
+      "stargazers_count": 4968,
+      "watchers_count": 4968,
       "language": "JavaScript",
       "has_issues": true,
       "has_projects": true,
@@ -89,7 +89,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 50,
+      "open_issues_count": 45,
       "license": {
         "key": "other",
         "name": "Other",
@@ -105,8 +105,8 @@
       "topics": [],
       "visibility": "public",
       "forks": 637,
-      "open_issues": 50,
-      "watchers": 4967,
+      "open_issues": 45,
+      "watchers": 4968,
       "default_branch": "master",
       "permissions": {
         "admin": true,
@@ -144,16 +144,16 @@
         }
       },
       "network_count": 637,
-      "subscribers_count": 85,
+      "subscribers_count": 84,
       "latest": {
         "branch": "Mythic-v4.0.0",
-        "commit_message": "consolidated tasking\n\n* got all tasking interfaces using the...",
-        "commit_date": 1796509756.0
+        "commit_message": "Merge pull request #619 from its-a-feature/Mythic-v4.0.0-bat...",
+        "commit_date": 1796592051.0
       },
       "category": "Mythic",
       "clones": {
-        "count": 13558,
-        "uniques": 1889
+        "count": 13864,
+        "uniques": 1900
       }
     },
     {
@@ -309,7 +309,7 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 21,
+        "count": 20,
         "uniques": 20
       }
     },
@@ -466,8 +466,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 14,
-        "uniques": 14
+        "count": 13,
+        "uniques": 13
       }
     },
     {
@@ -623,8 +623,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 24,
-        "uniques": 14
+        "count": 20,
+        "uniques": 11
       }
     },
     {
@@ -781,7 +781,7 @@
       "category": "macOS Tool",
       "clones": {
         "count": 32,
-        "uniques": 25
+        "uniques": 24
       }
     },
     {
@@ -937,8 +937,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 26,
-        "uniques": 20
+        "count": 22,
+        "uniques": 17
       }
     },
     {
@@ -2118,8 +2118,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 9,
-        "uniques": 9
+        "count": 8,
+        "uniques": 8
       }
     },
     {
@@ -2296,7 +2296,7 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 270,
+        "count": 262,
         "uniques": 105
       }
     },
@@ -2476,7 +2476,7 @@
       "category": "MythicMeta",
       "clones": {
         "count": 150,
-        "uniques": 57
+        "uniques": 58
       }
     },
     {
@@ -2871,8 +2871,8 @@
       },
       "category": "GhostWriter",
       "clones": {
-        "count": 5,
-        "uniques": 5
+        "count": 4,
+        "uniques": 4
       }
     },
     {
@@ -3049,8 +3049,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 116,
-        "uniques": 47
+        "count": 112,
+        "uniques": 45
       }
     },
     {
@@ -3211,8 +3211,8 @@
       },
       "category": "MythicDocs",
       "clones": {
-        "count": 11,
-        "uniques": 9
+        "count": 12,
+        "uniques": 10
       }
     },
     {
@@ -3284,13 +3284,13 @@
       "deployments_url": "https://api.github.com/repos/MythicMeta/overview/deployments",
       "created_at": "2023-04-20T23:05:14Z",
       "updated_at": "2026-11-12T07:34:50Z",
-      "pushed_at": "2026-12-05T06:56:20Z",
+      "pushed_at": "2026-12-06T06:44:24Z",
       "git_url": "git://github.com/MythicMeta/overview.git",
       "ssh_url": "git@github.com:MythicMeta/overview.git",
       "clone_url": "https://github.com/MythicMeta/overview.git",
       "svn_url": "https://github.com/MythicMeta/overview",
       "homepage": null,
-      "size": 34440,
+      "size": 34465,
       "stargazers_count": 8,
       "watchers_count": 8,
       "language": "JavaScript",
@@ -3385,13 +3385,13 @@
       "latest": {
         "branch": "main",
         "commit_message": "update data via action",
-        "commit_date": 1796453778.0,
+        "commit_date": 1796539462.0,
         "icon": ""
       },
       "category": "MythicMeta",
       "clones": {
         "count": 192,
-        "uniques": 105
+        "uniques": 106
       }
     },
     {
@@ -3569,8 +3569,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 41,
-        "uniques": 36
+        "count": 43,
+        "uniques": 37
       }
     },
     {
@@ -3748,7 +3748,7 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 11,
+        "count": 12,
         "uniques": 11
       }
     }
