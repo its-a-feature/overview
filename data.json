@@ -68,7 +68,7 @@
       "releases_url": "https://api.github.com/repos/its-a-feature/Mythic/releases{/id}",
       "deployments_url": "https://api.github.com/repos/its-a-feature/Mythic/deployments",
       "created_at": "2018-07-05T02:09:59Z",
-      "updated_at": "2026-12-08T23:08:08Z",
+      "updated_at": "2026-12-09T19:02:13Z",
       "pushed_at": "2026-12-08T17:58:41Z",
       "git_url": "git://github.com/its-a-feature/Mythic.git",
       "ssh_url": "git@github.com:its-a-feature/Mythic.git",
@@ -76,8 +76,8 @@
       "svn_url": "https://github.com/its-a-feature/Mythic",
       "homepage": "",
       "size": 919832,
-      "stargazers_count": 4972,
-      "watchers_count": 4972,
+      "stargazers_count": 4974,
+      "watchers_count": 4974,
       "language": "JavaScript",
       "has_issues": true,
       "has_projects": true,
@@ -89,7 +89,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 47,
+      "open_issues_count": 45,
       "license": {
         "key": "other",
         "name": "Other",
@@ -105,8 +105,8 @@
       "topics": [],
       "visibility": "public",
       "forks": 637,
-      "open_issues": 47,
-      "watchers": 4972,
+      "open_issues": 45,
+      "watchers": 4974,
       "default_branch": "master",
       "permissions": {
         "admin": true,
@@ -152,8 +152,8 @@
       },
       "category": "Mythic",
       "clones": {
-        "count": 14887,
-        "uniques": 1906
+        "count": 14281,
+        "uniques": 1944
       }
     },
     {
@@ -309,8 +309,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 19,
-        "uniques": 19
+        "count": 15,
+        "uniques": 15
       }
     },
     {
@@ -466,8 +466,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 12,
-        "uniques": 12
+        "count": 10,
+        "uniques": 10
       }
     },
     {
@@ -623,8 +623,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 19,
-        "uniques": 10
+        "count": 20,
+        "uniques": 11
       }
     },
     {
@@ -780,8 +780,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 35,
-        "uniques": 29
+        "count": 48,
+        "uniques": 34
       }
     },
     {
@@ -937,7 +937,7 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 23,
+        "count": 22,
         "uniques": 17
       }
     },
@@ -1061,6 +1061,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "parent": {
         "id": 3150005,
         "node_id": "MDEwOlJlcG9zaXRvcnkzMTUwMDA1",
@@ -1266,23 +1283,6 @@
         "open_issues": 0,
         "watchers": 85,
         "default_branch": "master"
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 15,
       "subscribers_count": 0,
@@ -2118,8 +2118,8 @@
       },
       "category": "macOS Tool",
       "clones": {
-        "count": 6,
-        "uniques": 6
+        "count": 9,
+        "uniques": 9
       }
     },
     {
@@ -2248,6 +2248,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -2270,23 +2287,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 13,
       "subscribers_count": 1,
       "latest": {
@@ -2296,8 +2296,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 281,
-        "uniques": 119
+        "count": 289,
+        "uniques": 125
       }
     },
     {
@@ -2426,6 +2426,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -2448,23 +2465,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 13,
       "subscribers_count": 1,
       "latest": {
@@ -2475,8 +2475,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 343,
-        "uniques": 78
+        "count": 402,
+        "uniques": 74
       }
     },
     {
@@ -2605,6 +2605,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -2845,23 +2862,6 @@
         "watchers": 26,
         "default_branch": "main"
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 9,
       "subscribers_count": 0,
       "latest": {
@@ -2871,8 +2871,8 @@
       },
       "category": "GhostWriter",
       "clones": {
-        "count": 3,
-        "uniques": 3
+        "count": 6,
+        "uniques": 5
       }
     },
     {
@@ -3001,6 +3001,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -3023,23 +3040,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 17,
       "subscribers_count": 3,
       "latest": {
@@ -3049,8 +3049,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 118,
-        "uniques": 51
+        "count": 66,
+        "uniques": 47
       }
     },
     {
@@ -3162,6 +3162,23 @@
         "triage": true,
         "pull": true
       },
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -3184,23 +3201,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 11,
       "subscribers_count": 2,
       "latest": {
@@ -3211,8 +3211,8 @@
       },
       "category": "MythicDocs",
       "clones": {
-        "count": 15,
-        "uniques": 11
+        "count": 17,
+        "uniques": 13
       }
     },
     {
@@ -3284,13 +3284,13 @@
       "deployments_url": "https://api.github.com/repos/MythicMeta/overview/deployments",
       "created_at": "2023-04-20T23:05:14Z",
       "updated_at": "2026-11-12T07:34:50Z",
-      "pushed_at": "2026-12-08T10:29:15Z",
+      "pushed_at": "2026-12-09T10:34:11Z",
       "git_url": "git://github.com/MythicMeta/overview.git",
       "ssh_url": "git@github.com:MythicMeta/overview.git",
       "clone_url": "https://github.com/MythicMeta/overview.git",
       "svn_url": "https://github.com/MythicMeta/overview",
       "homepage": null,
-      "size": 14879,
+      "size": 14884,
       "stargazers_count": 8,
       "watchers_count": 8,
       "language": "JavaScript",
@@ -3341,6 +3341,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -3363,35 +3380,18 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 0,
       "subscribers_count": 1,
       "latest": {
         "branch": "main",
         "commit_message": "update data via action",
-        "commit_date": 1796725752.0,
+        "commit_date": 1796812448.0,
         "icon": ""
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 195,
-        "uniques": 107
+        "count": 188,
+        "uniques": 101
       }
     },
     {
@@ -3520,6 +3520,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -3542,23 +3559,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 11,
       "subscribers_count": 1,
       "latest": {
@@ -3569,7 +3569,7 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 48,
+        "count": 49,
         "uniques": 41
       }
     },
@@ -3699,6 +3699,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicMeta",
@@ -3721,23 +3738,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 4,
       "subscribers_count": 2,
       "latest": {
@@ -3748,8 +3748,8 @@
       },
       "category": "MythicMeta",
       "clones": {
-        "count": 15,
-        "uniques": 13
+        "count": 19,
+        "uniques": 16
       }
     }
   ]
