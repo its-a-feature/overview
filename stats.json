@@ -62781,12 +62781,12 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 366,
+        "count": 1311
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 122,
+        "unique": 85
       }
     },
     "2026-12-11": {
@@ -62833,12 +62833,12 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 194,
+        "count": 502
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 131,
+        "unique": 93
       }
     },
     "2026-12-12": {
@@ -62878,6 +62878,58 @@
         "medium.com": {
           "count": 10,
           "unique": 6
+        },
+        "teams.public.onecdn.static.microsoft": {
+          "count": 7,
+          "unique": 6
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-13": {
+      "referrer": {
+        "Google": {
+          "count": 407,
+          "unique": 306
+        },
+        "github.com": {
+          "count": 274,
+          "unique": 212
+        },
+        "DuckDuckGo": {
+          "count": 38,
+          "unique": 22
+        },
+        "search.brave.com": {
+          "count": 35,
+          "unique": 25
+        },
+        "Bing": {
+          "count": 33,
+          "unique": 27
+        },
+        "academy.hackthebox.com": {
+          "count": 26,
+          "unique": 23
+        },
+        "specterops.io": {
+          "count": 17,
+          "unique": 15
+        },
+        "chatgpt.com": {
+          "count": 16,
+          "unique": 5
+        },
+        "medium.com": {
+          "count": 8,
+          "unique": 4
         },
         "teams.public.onecdn.static.microsoft": {
           "count": 7,
@@ -93436,15 +93488,35 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 1,
+        "count": 1
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 1,
+        "unique": 1
       }
     },
     "2026-12-11": {
+      "referrer": {
+        "Google": {
+          "count": 1,
+          "unique": 1
+        },
+        "github.com": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-12-12": {
       "referrer": {
         "Google": {
           "count": 1,
@@ -93464,7 +93536,7 @@
         "unique": 0
       }
     },
-    "2026-12-12": {
+    "2026-12-13": {
       "referrer": {
         "Google": {
           "count": 1,
@@ -118365,8 +118437,8 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 2,
+        "count": 2
       },
       "traffic": {
         "count": 0,
@@ -118389,8 +118461,8 @@
         "count": 0
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 4,
+        "unique": 4
       }
     },
     "2026-12-12": {
@@ -118398,6 +118470,26 @@
         "Google": {
           "count": 4,
           "unique": 4
+        },
+        "github.com": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-13": {
+      "referrer": {
+        "Google": {
+          "count": 2,
+          "unique": 2
         },
         "github.com": {
           "count": 1,
@@ -148503,15 +148595,31 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 2,
+        "count": 2
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 1,
+        "unique": 1
       }
     },
     "2026-12-11": {
+      "referrer": {
+        "Google": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
+      }
+    },
+    "2026-12-12": {
       "referrer": {
         "Google": {
           "count": 1,
@@ -148527,7 +148635,7 @@
         "unique": 0
       }
     },
-    "2026-12-12": {
+    "2026-12-13": {
       "referrer": {
         "Google": {
           "count": 1,
@@ -178360,12 +178468,12 @@
         }
       },
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 2,
+        "count": 3
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 1,
+        "unique": 1
       }
     },
     "2026-12-11": {
@@ -178376,6 +178484,17 @@
         }
       },
       "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 3,
+        "unique": 3
+      }
+    },
+    "2026-12-12": {
+      "referrer": {},
+      "clones": {
         "unique": 0,
         "count": 0
       },
@@ -178384,7 +178503,7 @@
         "unique": 0
       }
     },
-    "2026-12-12": {
+    "2026-12-13": {
       "referrer": {},
       "clones": {
         "unique": 0,
@@ -215962,15 +216081,39 @@
         }
       },
       "clones": {
+        "unique": 3,
+        "count": 3
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-12-11": {
+      "referrer": {
+        "Google": {
+          "count": 4,
+          "unique": 3
+        },
+        "Baidu": {
+          "count": 1,
+          "unique": 1
+        },
+        "elastic.co": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
         "unique": 0,
         "count": 0
       },
       "traffic": {
-        "count": 0,
-        "unique": 0
+        "count": 3,
+        "unique": 3
       }
     },
-    "2026-12-11": {
+    "2026-12-12": {
       "referrer": {
         "Google": {
           "count": 4,
@@ -215994,18 +216137,10 @@
         "unique": 0
       }
     },
-    "2026-12-12": {
+    "2026-12-13": {
       "referrer": {
         "Google": {
-          "count": 4,
-          "unique": 3
-        },
-        "Baidu": {
-          "count": 1,
-          "unique": 1
-        },
-        "elastic.co": {
-          "count": 1,
+          "count": 2,
           "unique": 1
         }
       },
@@ -231533,6 +231668,17 @@
       }
     },
     "2026-12-12": {
+      "referrer": {},
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-13": {
       "referrer": {},
       "clones": {
         "unique": 0,
@@ -247876,8 +248022,8 @@
     "2026-12-10": {
       "referrer": {},
       "clones": {
-        "unique": 0,
-        "count": 0
+        "unique": 1,
+        "count": 1
       },
       "traffic": {
         "count": 0,
@@ -247885,6 +248031,17 @@
       }
     },
     "2026-12-11": {
+      "referrer": {},
+      "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-12": {
       "referrer": {},
       "clones": {
         "unique": 0,
@@ -247895,7 +248052,7 @@
         "unique": 0
       }
     },
-    "2026-12-12": {
+    "2026-12-13": {
       "referrer": {},
       "clones": {
         "unique": 0,
@@ -264165,6 +264322,22 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-12-13": {
+      "referrer": {
+        "Google": {
+          "count": 1,
+          "unique": 1
+        }
+      },
+      "clones": {
+        "unique": 0,
+        "count": 0
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/MythicContainer": {
@@ -276757,6 +276930,26 @@
         "count": 7,
         "unique": 3
       }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 4,
+        "count": 6
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 7,
+        "count": 8
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/MythicContainerPyPi": {
@@ -288309,6 +288502,26 @@
         "count": 8,
         "unique": 3
       }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 5,
+        "count": 8
+      },
+      "traffic": {
+        "count": 1,
+        "unique": 1
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 5,
+        "count": 6
+      },
+      "traffic": {
+        "count": 17,
+        "unique": 5
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/mythic_sync": {
@@ -293216,6 +293429,26 @@
       "clones": {
         "unique": 1,
         "count": 1
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 0,
+        "count": 0
       },
       "traffic": {
         "count": 0,
@@ -305823,6 +306056,26 @@
         "count": 0,
         "unique": 0
       }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 4,
+        "count": 4
+      },
+      "traffic": {
+        "count": 4,
+        "unique": 1
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 4,
+        "count": 6
+      },
+      "traffic": {
+        "count": 8,
+        "unique": 2
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/Documentation": {
@@ -315814,6 +316067,26 @@
       "traffic": {
         "count": 3,
         "unique": 3
+      }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 4,
+        "unique": 4
       }
     }
   },
@@ -329057,6 +329330,26 @@
         "count": 2,
         "unique": 2
       }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 2,
+        "count": 4
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 12,
+        "count": 20
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/ExampleContainers": {
@@ -341239,6 +341532,26 @@
         "count": 2,
         "unique": 2
       }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 2,
+        "count": 2
+      },
+      "traffic": {
+        "count": 14,
+        "unique": 1
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 3,
+        "count": 3
+      },
+      "traffic": {
+        "count": 2,
+        "unique": 2
+      }
     }
   },
   "https://api.github.com/repos/MythicMeta/Mythic_Docker_Templates": {
@@ -352320,6 +352633,26 @@
       "traffic": {
         "count": 1,
         "unique": 1
+      }
+    },
+    "2026-12-10": {
+      "clones": {
+        "unique": 1,
+        "count": 1
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
+      }
+    },
+    "2026-12-11": {
+      "clones": {
+        "unique": 2,
+        "count": 3
+      },
+      "traffic": {
+        "count": 0,
+        "unique": 0
       }
     }
   }
